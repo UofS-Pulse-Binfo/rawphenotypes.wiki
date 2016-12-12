@@ -11,7 +11,7 @@ This module requires the typical configuration of user permissions, as well as, 
 
 This module provides two permission checkboxes on the Drupal User Permission page (Administration Toolbar > People > Permissions). 
 
-[SCREENSHOT 2 GOES HERE]
+[[images/rawphenotypes.screenshot2.png]]
 
 The first provides access to the summary, upload and instructions pages whereas the second provides access to the download page. I suggest creating two roles (e.g. "Phenotype Access" and "Phenotype Download"), each with one permission to allow you to specify that some users can upload the data but not download it.
 
@@ -20,7 +20,7 @@ The first provides access to the summary, upload and instructions pages whereas 
 ### Creating Phenotyping Projects
 To manage projects, click on the configure link to the right of Raw Phenotypes on the module page and then click on "Manage Projects". This module uses existing Tripal/Chado Projects as a base and then provides an administrative interface for assigning essential and/or optional traits and users to a pre-existing project. Thus, to add a project to the various raw phenotypes pages, you go to "Manage Projects", select an existing Tripal/Chado project from the dropdown and click "Create Project".
 
-[SCREENSHOT 1 GOES HERE]
+[[images/rawphenotypes.screenshot1.png]]
 
 **NOTE: This will not create a new Tripal/Chado project, nor will it visibly alter the existing Tripal Project node. All it will do is add an internal record that this project will have raw phenotypic data and should be made available through the Raw Phenotypes "Manage Projects" configuration page.**
 
