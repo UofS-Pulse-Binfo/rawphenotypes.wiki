@@ -27,11 +27,11 @@ To manage projects, click on the configure link to the right of Raw Phenotypes o
 ### 3. Giving Users permission to Projects
 In addition to giving users permission to the Phenotyping pages as you did in Step #1, you also need to assign them to projects. This allows you to control who uploads/downloads data for each project and also ensures that users don't have to scroll through a long list of projects they are not involved in. First go to the "Manage Projects" page (Admin > Tripal > Extensions > Raw Phenotypes > Manage Projects) and click on the name of the project you wish to give users permission to. This will bring you to the Phenotyping Project Administration page where you can add both users and traits (See Step #4).
 
-[Screenshot 3 ]
+[[images/rawphenotypes.screenshot3.png]]
 
 Next, expand the "Add Users" fieldset and search for the name of the user you would like to add. Select the user's name from the autocomplete box and click "Add User". The user has now been given permission to the project and provided the have the "Access" permission in Step #1, they will now see this project listed on the Upload, Backup and Instruction pages. Furthermore, if they have the "Download" permission in Step #1, they will also be able to choose this project on the download page.
 
-[Screenshot 4 ]
+[[images/rawphenotypes.screenshot4.png]]
 
 ## 4. Add Traits/Measurements to Projects
 
@@ -39,7 +39,7 @@ The Raw Phenotypes module considers each column header in the data collection sp
 
 By default, the module will add Planting Date as well as the plant properties "Name","Entry","Location","Plot","Rep" to uniquely identify the plants being phenotyped. To add additional traits, click on "Add Column Header", enter the required information and click "Add Column Header". Each measurement should include details of how to record it, units and definition to help data collectors and these details will be displayed on the instruction page. Furthermore, since the unit is included in the unique name, this system can support data for the same trait being collected via different methods or scales and correctly keep the data separate.
 
-[ Screenshot 5 ]
+[[images/rawphenotypes.screenshot5.png]]
 
 **Note: The "Name", "Trait Rep/Stages", and "Unit" will be combined to form the column header in the data collection spreadsheet. While you want it descriptive and unique, keep in mind the restricted space on a data collection tablet.**
 
